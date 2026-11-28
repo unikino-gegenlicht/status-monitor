@@ -96,7 +96,7 @@
     "timeDay": 2799,
     "timeWeek": 2676,
     "timeMonth": 2712,
-    "timeYear": 2280,
+    "timeYear": 2281,
     "dailyMinutesDown": {
       "2026-02-03": 55,
       "2026-03-06": 24,
@@ -124,7 +124,7 @@
     "timeDay": 1801,
     "timeWeek": 1653,
     "timeMonth": 1771,
-    "timeYear": 1288,
+    "timeYear": 1289,
     "dailyMinutesDown": {
       "2025-12-14": 16,
       "2026-04-06": 51,
@@ -171,7 +171,7 @@
     "timeDay": 1445,
     "timeWeek": 1087,
     "timeMonth": 1121,
-    "timeYear": 1667,
+    "timeYear": 1670,
     "dailyMinutesDown": {
       "2025-12-14": 16,
       "2026-04-06": 51,
@@ -271,17 +271,17 @@
     "url": "mail.gegenlicht.net",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "smtp",
-    "status": "up",
+    "status": "down",
     "uptime": "99.58%",
-    "uptimeDay": "67.76%",
-    "uptimeWeek": "79.47%",
+    "uptimeDay": "67.72%",
+    "uptimeWeek": "79.46%",
     "uptimeMonth": "92.66%",
     "uptimeYear": "99.38%",
     "time": 142,
     "timeDay": 157,
     "timeWeek": 148,
     "timeMonth": 142,
-    "timeYear": 144,
+    "timeYear": 143,
     "dailyMinutesDown": {
       "2026-04-06": 51,
       "2026-11-17": 239,
@@ -292,7 +292,7 @@
       "2026-11-26": 131,
       "2026-11-25": 284,
       "2026-11-27": 371,
-      "2026-11-28": 464
+      "2026-11-28": 465
     }
   },
   {
