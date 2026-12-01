@@ -271,10 +271,10 @@
     "url": "mail.gegenlicht.net",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "smtp",
-    "status": "up",
+    "status": "down",
     "uptime": "99.49%",
-    "uptimeDay": "62.46%",
-    "uptimeWeek": "80.03%",
+    "uptimeDay": "62.41%",
+    "uptimeWeek": "80.02%",
     "uptimeMonth": "90.92%",
     "uptimeYear": "99.23%",
     "time": 142,
@@ -294,7 +294,7 @@
       "2026-11-27": 371,
       "2026-11-28": 469,
       "2026-11-29": 217,
-      "2026-12-01": 541
+      "2026-12-01": 542
     }
   },
   {
