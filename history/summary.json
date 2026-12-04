@@ -56,11 +56,11 @@
     "icon": "https://www.limesurvey.org/templates/limesurvey/favicon.ico",
     "slug": "survey-and-form-tool",
     "status": "down",
-    "uptime": "95.03%",
-    "uptimeDay": "99.93%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "98.59%",
+    "uptime": "95.01%",
+    "uptimeDay": "88.30%",
+    "uptimeWeek": "98.33%",
+    "uptimeMonth": "99.62%",
+    "uptimeYear": "98.56%",
     "time": 1149,
     "timeDay": 404,
     "timeWeek": 1183,
@@ -79,7 +79,8 @@
       "2026-10-10": 1440,
       "2026-10-09": 1440,
       "2026-10-08": 118,
-      "2026-12-03": 1
+      "2026-12-04": 51,
+      "2026-12-03": 118
     }
   },
   {
@@ -97,7 +98,7 @@
     "timeDay": 2577,
     "timeWeek": 2663,
     "timeMonth": 2776,
-    "timeYear": 2291,
+    "timeYear": 2292,
     "dailyMinutesDown": {
       "2026-02-03": 55,
       "2026-03-06": 24,
@@ -172,7 +173,7 @@
     "timeDay": 1093,
     "timeWeek": 1144,
     "timeMonth": 1136,
-    "timeYear": 1673,
+    "timeYear": 1670,
     "dailyMinutesDown": {
       "2025-12-14": 16,
       "2026-04-06": 51,
@@ -191,20 +192,21 @@
     "icon": "https://icons.duckduckgo.com/ip3/lists.gegenlicht.net.ico",
     "slug": "mailing-list-management",
     "status": "down",
-    "uptime": "99.87%",
-    "uptimeDay": "99.96%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "99.99%",
+    "uptime": "99.85%",
+    "uptimeDay": "88.33%",
+    "uptimeWeek": "98.33%",
+    "uptimeMonth": "99.62%",
+    "uptimeYear": "99.96%",
     "time": 1557,
     "timeDay": 5995,
     "timeWeek": 1776,
     "timeMonth": 1684,
-    "timeYear": 1569,
+    "timeYear": 1566,
     "dailyMinutesDown": {
       "2025-12-14": 16,
       "2026-04-06": 51,
-      "2026-12-03": 1
+      "2026-12-04": 51,
+      "2026-12-03": 117
     }
   },
   {
