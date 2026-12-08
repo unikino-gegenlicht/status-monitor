@@ -45,7 +45,7 @@
     "timeDay": 736,
     "timeWeek": 841,
     "timeMonth": 806,
-    "timeYear": 805,
+    "timeYear": 804,
     "dailyMinutesDown": {
       "2026-04-06": 51
     }
@@ -56,7 +56,7 @@
     "icon": "https://www.limesurvey.org/templates/limesurvey/favicon.ico",
     "slug": "survey-and-form-tool",
     "status": "up",
-    "uptime": "94.98%",
+    "uptime": "94.99%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "93.32%",
     "uptimeMonth": "98.46%",
@@ -98,7 +98,7 @@
     "timeDay": 2725,
     "timeWeek": 3068,
     "timeMonth": 2866,
-    "timeYear": 2308,
+    "timeYear": 2310,
     "dailyMinutesDown": {
       "2026-02-03": 55,
       "2026-03-06": 24,
@@ -117,7 +117,7 @@
     "icon": "https://rallly.co/favicon.ico",
     "slug": "appointment-planner",
     "status": "up",
-    "uptime": "91.45%",
+    "uptime": "91.46%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
@@ -126,7 +126,7 @@
     "timeDay": 1724,
     "timeWeek": 1904,
     "timeMonth": 1842,
-    "timeYear": 1311,
+    "timeYear": 1312,
     "dailyMinutesDown": {
       "2025-12-14": 16,
       "2026-04-06": 51,
@@ -173,7 +173,7 @@
     "timeDay": 1123,
     "timeWeek": 1189,
     "timeMonth": 1147,
-    "timeYear": 1673,
+    "timeYear": 1675,
     "dailyMinutesDown": {
       "2025-12-14": 16,
       "2026-04-06": 51,
@@ -201,7 +201,7 @@
     "timeDay": 1081,
     "timeWeek": 2443,
     "timeMonth": 1855,
-    "timeYear": 1580,
+    "timeYear": 1582,
     "dailyMinutesDown": {
       "2025-12-14": 16,
       "2026-04-06": 51,
@@ -276,17 +276,17 @@
     "url": "mail.gegenlicht.net",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "smtp",
-    "status": "down",
-    "uptime": "99.29%",
-    "uptimeDay": "99.96%",
-    "uptimeWeek": "83.51%",
-    "uptimeMonth": "87.13%",
-    "uptimeYear": "98.92%",
+    "status": "up",
+    "uptime": "99.21%",
+    "uptimeDay": "53.30%",
+    "uptimeWeek": "79.07%",
+    "uptimeMonth": "85.60%",
+    "uptimeYear": "98.79%",
     "time": 142,
-    "timeDay": 143,
-    "timeWeek": 151,
-    "timeMonth": 148,
-    "timeYear": 143,
+    "timeDay": 158,
+    "timeWeek": 153,
+    "timeMonth": 149,
+    "timeYear": 144,
     "dailyMinutesDown": {
       "2026-04-06": 51,
       "2026-11-17": 239,
@@ -303,7 +303,7 @@
       "2026-12-02": 948,
       "2026-12-03": 268,
       "2026-12-05": 200,
-      "2026-12-08": 1
+      "2026-12-08": 672
     }
   },
   {
