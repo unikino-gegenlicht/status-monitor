@@ -12,7 +12,7 @@
     "uptimeYear": "99.46%",
     "time": 1378,
     "timeDay": 1249,
-    "timeWeek": 1408,
+    "timeWeek": 1421,
     "timeMonth": 1370,
     "timeYear": 1336,
     "dailyMinutesDown": {
@@ -43,7 +43,7 @@
     "uptimeYear": "99.99%",
     "time": 806,
     "timeDay": 736,
-    "timeWeek": 834,
+    "timeWeek": 841,
     "timeMonth": 806,
     "timeYear": 805,
     "dailyMinutesDown": {
@@ -63,7 +63,7 @@
     "uptimeYear": "98.46%",
     "time": 1155,
     "timeDay": 1288,
-    "timeWeek": 1345,
+    "timeWeek": 1359,
     "timeMonth": 1386,
     "timeYear": 1210,
     "dailyMinutesDown": {
@@ -96,7 +96,7 @@
     "uptimeYear": "99.24%",
     "time": 2190,
     "timeDay": 2725,
-    "timeWeek": 3018,
+    "timeWeek": 3068,
     "timeMonth": 2866,
     "timeYear": 2308,
     "dailyMinutesDown": {
@@ -124,7 +124,7 @@
     "uptimeYear": "93.07%",
     "time": 1296,
     "timeDay": 1724,
-    "timeWeek": 1892,
+    "timeWeek": 1904,
     "timeMonth": 1842,
     "timeYear": 1311,
     "dailyMinutesDown": {
@@ -171,7 +171,7 @@
     "uptimeYear": "98.81%",
     "time": 1470,
     "timeDay": 1123,
-    "timeWeek": 1183,
+    "timeWeek": 1189,
     "timeMonth": 1147,
     "timeYear": 1673,
     "dailyMinutesDown": {
@@ -199,7 +199,7 @@
     "uptimeYear": "99.68%",
     "time": 1553,
     "timeDay": 1081,
-    "timeWeek": 2291,
+    "timeWeek": 2443,
     "timeMonth": 1855,
     "timeYear": 1580,
     "dailyMinutesDown": {
@@ -223,7 +223,7 @@
     "uptimeYear": "99.99%",
     "time": 702,
     "timeDay": 670,
-    "timeWeek": 699,
+    "timeWeek": 700,
     "timeMonth": 673,
     "timeYear": 643,
     "dailyMinutesDown": {
@@ -244,7 +244,7 @@
     "uptimeYear": "99.99%",
     "time": 142,
     "timeDay": 141,
-    "timeWeek": 154,
+    "timeWeek": 153,
     "timeMonth": 147,
     "timeYear": 143,
     "dailyMinutesDown": {
@@ -264,7 +264,7 @@
     "uptimeYear": "99.99%",
     "time": 142,
     "timeDay": 144,
-    "timeWeek": 154,
+    "timeWeek": 156,
     "timeMonth": 146,
     "timeYear": 143,
     "dailyMinutesDown": {
@@ -276,15 +276,15 @@
     "url": "mail.gegenlicht.net",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "smtp",
-    "status": "up",
+    "status": "down",
     "uptime": "99.29%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "82.96%",
+    "uptimeDay": "99.96%",
+    "uptimeWeek": "83.51%",
     "uptimeMonth": "87.13%",
     "uptimeYear": "98.92%",
     "time": 142,
     "timeDay": 143,
-    "timeWeek": 150,
+    "timeWeek": 151,
     "timeMonth": 148,
     "timeYear": 143,
     "dailyMinutesDown": {
@@ -302,7 +302,8 @@
       "2026-12-01": 787,
       "2026-12-02": 948,
       "2026-12-03": 268,
-      "2026-12-05": 200
+      "2026-12-05": 200,
+      "2026-12-08": 1
     }
   },
   {
@@ -318,7 +319,7 @@
     "uptimeYear": "99.99%",
     "time": 142,
     "timeDay": 141,
-    "timeWeek": 151,
+    "timeWeek": 152,
     "timeMonth": 146,
     "timeYear": 143,
     "dailyMinutesDown": {
@@ -338,7 +339,7 @@
     "uptimeYear": "99.99%",
     "time": 142,
     "timeDay": 142,
-    "timeWeek": 153,
+    "timeWeek": 154,
     "timeMonth": 146,
     "timeYear": 143,
     "dailyMinutesDown": {
