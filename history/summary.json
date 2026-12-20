@@ -12,7 +12,7 @@
     "uptimeYear": "99.46%",
     "time": 1382,
     "timeDay": 1131,
-    "timeWeek": 1300,
+    "timeWeek": 1305,
     "timeMonth": 1300,
     "timeYear": 1332,
     "dailyMinutesDown": {
@@ -43,7 +43,7 @@
     "uptimeYear": "99.99%",
     "time": 803,
     "timeDay": 772,
-    "timeWeek": 786,
+    "timeWeek": 791,
     "timeMonth": 779,
     "timeYear": 801,
     "dailyMinutesDown": {
@@ -63,7 +63,7 @@
     "uptimeYear": "98.46%",
     "time": 1163,
     "timeDay": 1212,
-    "timeWeek": 1336,
+    "timeWeek": 1344,
     "timeMonth": 1309,
     "timeYear": 1215,
     "dailyMinutesDown": {
@@ -96,7 +96,7 @@
     "uptimeYear": "99.24%",
     "time": 2213,
     "timeDay": 2963,
-    "timeWeek": 2777,
+    "timeWeek": 2794,
     "timeMonth": 2801,
     "timeYear": 2334,
     "dailyMinutesDown": {
@@ -170,7 +170,7 @@
     "uptimeYear": "98.82%",
     "time": 1465,
     "timeDay": 953,
-    "timeWeek": 1084,
+    "timeWeek": 1075,
     "timeMonth": 1112,
     "timeYear": 1665,
     "dailyMinutesDown": {
@@ -197,7 +197,7 @@
     "uptimeYear": "99.69%",
     "time": 1430,
     "timeDay": 952,
-    "timeWeek": 1098,
+    "timeWeek": 1099,
     "timeMonth": 1593,
     "timeYear": 1572,
     "dailyMinutesDown": {
@@ -220,7 +220,7 @@
     "uptimeYear": "99.99%",
     "time": 656,
     "timeDay": 563,
-    "timeWeek": 671,
+    "timeWeek": 670,
     "timeMonth": 650,
     "timeYear": 640,
     "dailyMinutesDown": {
@@ -261,7 +261,7 @@
     "uptimeYear": "99.99%",
     "time": 142,
     "timeDay": 120,
-    "timeWeek": 142,
+    "timeWeek": 143,
     "timeMonth": 141,
     "timeYear": 142,
     "dailyMinutesDown": {
@@ -273,15 +273,15 @@
     "url": "mail.gegenlicht.net",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "smtp",
-    "status": "up",
+    "status": "down",
     "uptime": "98.99%",
-    "uptimeDay": "78.16%",
+    "uptimeDay": "78.13%",
     "uptimeWeek": "92.39%",
     "uptimeMonth": "83.95%",
     "uptimeYear": "98.44%",
     "time": 143,
     "timeDay": 151,
-    "timeWeek": 147,
+    "timeWeek": 148,
     "timeMonth": 149,
     "timeYear": 143,
     "dailyMinutesDown": {
@@ -306,7 +306,7 @@
       "2026-12-12": 94,
       "2026-12-17": 188,
       "2026-12-16": 264,
-      "2026-12-20": 314
+      "2026-12-20": 315
     }
   },
   {
@@ -342,7 +342,7 @@
     "uptimeYear": "99.99%",
     "time": 142,
     "timeDay": 119,
-    "timeWeek": 144,
+    "timeWeek": 143,
     "timeMonth": 141,
     "timeYear": 142,
     "dailyMinutesDown": {
