@@ -11,9 +11,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.46%",
     "time": 1382,
-    "timeDay": 1243,
+    "timeDay": 1131,
     "timeWeek": 1300,
-    "timeMonth": 1294,
+    "timeMonth": 1300,
     "timeYear": 1332,
     "dailyMinutesDown": {
       "2026-02-03": 58,
@@ -42,9 +42,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 803,
-    "timeDay": 785,
+    "timeDay": 772,
     "timeWeek": 786,
-    "timeMonth": 775,
+    "timeMonth": 779,
     "timeYear": 801,
     "dailyMinutesDown": {
       "2026-04-06": 51
@@ -62,9 +62,9 @@
     "uptimeMonth": "98.46%",
     "uptimeYear": "98.46%",
     "time": 1163,
-    "timeDay": 1252,
+    "timeDay": 1212,
     "timeWeek": 1336,
-    "timeMonth": 1307,
+    "timeMonth": 1309,
     "timeYear": 1215,
     "dailyMinutesDown": {
       "2026-01-05": 51,
@@ -95,9 +95,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.24%",
     "time": 2213,
-    "timeDay": 2836,
+    "timeDay": 2963,
     "timeWeek": 2777,
-    "timeMonth": 2791,
+    "timeMonth": 2801,
     "timeYear": 2334,
     "dailyMinutesDown": {
       "2026-02-03": 55,
@@ -123,9 +123,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "93.08%",
     "time": 1290,
-    "timeDay": 1685,
+    "timeDay": 1564,
     "timeWeek": 1774,
-    "timeMonth": 1765,
+    "timeMonth": 1773,
     "timeYear": 1320,
     "dailyMinutesDown": {
       "2026-04-06": 51,
@@ -169,9 +169,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "98.82%",
     "time": 1465,
-    "timeDay": 1014,
+    "timeDay": 953,
     "timeWeek": 1084,
-    "timeMonth": 1104,
+    "timeMonth": 1112,
     "timeYear": 1665,
     "dailyMinutesDown": {
       "2026-04-06": 51,
@@ -196,9 +196,9 @@
     "uptimeMonth": "96.34%",
     "uptimeYear": "99.69%",
     "time": 1430,
-    "timeDay": 1057,
+    "timeDay": 952,
     "timeWeek": 1098,
-    "timeMonth": 1640,
+    "timeMonth": 1593,
     "timeYear": 1572,
     "dailyMinutesDown": {
       "2026-04-06": 51,
@@ -219,9 +219,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 656,
-    "timeDay": 593,
+    "timeDay": 563,
     "timeWeek": 671,
-    "timeMonth": 648,
+    "timeMonth": 650,
     "timeYear": 640,
     "dailyMinutesDown": {
       "2026-03-14": 17,
@@ -240,9 +240,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 142,
-    "timeDay": 133,
+    "timeDay": 119,
     "timeWeek": 142,
-    "timeMonth": 141,
+    "timeMonth": 142,
     "timeYear": 143,
     "dailyMinutesDown": {
       "2026-04-06": 51
@@ -260,9 +260,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 142,
-    "timeDay": 132,
+    "timeDay": 120,
     "timeWeek": 142,
-    "timeMonth": 140,
+    "timeMonth": 141,
     "timeYear": 142,
     "dailyMinutesDown": {
       "2026-04-06": 51
@@ -274,15 +274,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "smtp",
     "status": "down",
-    "uptime": "99.03%",
-    "uptimeDay": "99.97%",
-    "uptimeWeek": "95.51%",
-    "uptimeMonth": "84.67%",
-    "uptimeYear": "98.50%",
+    "uptime": "99.01%",
+    "uptimeDay": "88.59%",
+    "uptimeWeek": "93.88%",
+    "uptimeMonth": "84.30%",
+    "uptimeYear": "98.46%",
     "time": 143,
-    "timeDay": 131,
+    "timeDay": 119,
     "timeWeek": 143,
-    "timeMonth": 147,
+    "timeMonth": 148,
     "timeYear": 143,
     "dailyMinutesDown": {
       "2026-04-06": 51,
@@ -306,7 +306,7 @@
       "2026-12-12": 94,
       "2026-12-17": 188,
       "2026-12-16": 264,
-      "2026-12-20": 0
+      "2026-12-20": 164
     }
   },
   {
@@ -321,7 +321,7 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 142,
-    "timeDay": 132,
+    "timeDay": 120,
     "timeWeek": 143,
     "timeMonth": 140,
     "timeYear": 142,
@@ -341,9 +341,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 142,
-    "timeDay": 133,
+    "timeDay": 119,
     "timeWeek": 144,
-    "timeMonth": 140,
+    "timeMonth": 141,
     "timeYear": 142,
     "dailyMinutesDown": {
       "2026-04-06": 51
