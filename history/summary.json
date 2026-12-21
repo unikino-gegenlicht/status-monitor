@@ -13,7 +13,7 @@
     "time": 1383,
     "timeDay": 1500,
     "timeWeek": 1329,
-    "timeMonth": 1307,
+    "timeMonth": 1300,
     "timeYear": 1332,
     "dailyMinutesDown": {
       "2026-02-03": 58,
@@ -44,7 +44,7 @@
     "time": 803,
     "timeDay": 885,
     "timeWeek": 803,
-    "timeMonth": 782,
+    "timeMonth": 780,
     "timeYear": 801,
     "dailyMinutesDown": {
       "2026-04-06": 51
@@ -64,7 +64,7 @@
     "time": 1163,
     "timeDay": 1635,
     "timeWeek": 1381,
-    "timeMonth": 1319,
+    "timeMonth": 1312,
     "timeYear": 1217,
     "dailyMinutesDown": {
       "2026-01-05": 51,
@@ -97,7 +97,7 @@
     "time": 2216,
     "timeDay": 3003,
     "timeWeek": 2820,
-    "timeMonth": 2808,
+    "timeMonth": 2794,
     "timeYear": 2338,
     "dailyMinutesDown": {
       "2026-02-03": 55,
@@ -125,7 +125,7 @@
     "time": 1292,
     "timeDay": 2013,
     "timeWeek": 1804,
-    "timeMonth": 1781,
+    "timeMonth": 1773,
     "timeYear": 1323,
     "dailyMinutesDown": {
       "2026-04-06": 51,
@@ -171,7 +171,7 @@
     "time": 1466,
     "timeDay": 1254,
     "timeWeek": 1097,
-    "timeMonth": 1116,
+    "timeMonth": 1110,
     "timeYear": 1667,
     "dailyMinutesDown": {
       "2026-04-06": 51,
@@ -198,7 +198,7 @@
     "time": 1431,
     "timeDay": 1352,
     "timeWeek": 1130,
-    "timeMonth": 1585,
+    "timeMonth": 1577,
     "timeYear": 1574,
     "dailyMinutesDown": {
       "2026-04-06": 51,
@@ -221,7 +221,7 @@
     "time": 656,
     "timeDay": 746,
     "timeWeek": 679,
-    "timeMonth": 653,
+    "timeMonth": 648,
     "timeYear": 640,
     "dailyMinutesDown": {
       "2026-03-14": 17,
@@ -242,7 +242,7 @@
     "time": 142,
     "timeDay": 172,
     "timeWeek": 146,
-    "timeMonth": 143,
+    "timeMonth": 142,
     "timeYear": 143,
     "dailyMinutesDown": {
       "2026-04-06": 51
@@ -262,7 +262,7 @@
     "time": 142,
     "timeDay": 177,
     "timeWeek": 147,
-    "timeMonth": 142,
+    "timeMonth": 141,
     "timeYear": 143,
     "dailyMinutesDown": {
       "2026-04-06": 51
@@ -275,14 +275,14 @@
     "slug": "smtp",
     "status": "up",
     "uptime": "98.96%",
-    "uptimeDay": "65.77%",
+    "uptimeDay": "72.98%",
     "uptimeWeek": "89.74%",
     "uptimeMonth": "83.34%",
     "uptimeYear": "98.38%",
     "time": 143,
     "timeDay": 149,
     "timeWeek": 145,
-    "timeMonth": 148,
+    "timeMonth": 147,
     "timeYear": 143,
     "dailyMinutesDown": {
       "2026-04-06": 51,
@@ -324,7 +324,7 @@
     "time": 142,
     "timeDay": 171,
     "timeWeek": 146,
-    "timeMonth": 141,
+    "timeMonth": 140,
     "timeYear": 142,
     "dailyMinutesDown": {
       "2026-04-06": 51
@@ -344,7 +344,7 @@
     "time": 142,
     "timeDay": 168,
     "timeWeek": 147,
-    "timeMonth": 142,
+    "timeMonth": 141,
     "timeYear": 143,
     "dailyMinutesDown": {
       "2026-04-06": 51
